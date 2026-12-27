@@ -1,0 +1,13 @@
+id,question,answer
+Q1,Delivered orders (all 16 weeks),320275
+Q2,Net GMV by city since launch,"{'Bengaluru': 9892157.07, 'Mumbai': 7637837.87, 'Hyderabad': 5298241.7, 'Gurugram': 4495169.19, 'Bombay': 1343168.24, 'Gurgaon': 767787.6}"
+Q3,Night order share since launch (%),16.92
+Q4,AOV night / day since launch,"{'night': np.float64(473.01), 'day': np.float64(574.13)}"
+Q5,On-time % night / day since launch,"{'night': nan, 'day': nan}"
+Q6,CM/order night / day since launch,"{'night': np.float64(409.16), 'day': np.float64(535.47)}"
+Q7,Most negative CM/night-order city,Bombay
+Q8,Night repeat rate (%),39.94
+Q9,Refund rate % night / day,"{'night': np.float64(0.0), 'day': np.float64(0.0)}"
+Q10,Duplicate order rows removed,1133
+Q11,Raw rows with UTC timestamps,102224
+Q12,"Exp night orders/user (treat, ctrl, lift %, p)","{'treat': np.float64(0.2261), 'ctrl': np.float64(0.1984), 'lift_pct': np.float64(13.95), 'p_val': 3.1007628680580895e-06}"
