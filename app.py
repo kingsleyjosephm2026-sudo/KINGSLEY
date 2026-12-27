@@ -16,7 +16,7 @@ def load_csv_safe(name: str) -> pd.DataFrame:
     return pd.DataFrame()
 
 answers = load_csv_safe("answers_12.csv")
-df = load_csv_safe("launch_clean.csv")
+df = load_csv_safe("launch_clean_sample.csv")
 
 if df.empty:
     st.warning("outputs/launch_clean.csv is empty or missing. Upload populated CSVs to outputs/ on GitHub.")
